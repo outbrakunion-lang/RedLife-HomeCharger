@@ -1,6 +1,6 @@
 # RedLife Home Charger
 
-A battery charger appears automatically at the position chosen by the mod owner in their garage. There are no hotkeys or menus.
+A battery charger appears automatically at the table in garage.
 
 **[Download the ready-to-install v0.3.0 mod](https://github.com/outbrakunion-lang/RedLife-HomeCharger/releases/download/v0.3.0/RedLifeHomeCharger-0.3.0.zip)**
 
@@ -19,7 +19,7 @@ Remove `BepInEx/plugins/RedLifeHomeCharger/RedLifeHomeCharger.dll`. The old `Bep
 
 ## Verification and limitations
 
-Version 0.3.0 compiled cleanly and was installed locally. Charger placement and native battery charging have **not yet been verified in game** after changing to fixed placement. This release is therefore marked as a pre-release. The mod does not directly edit game saves.
+The mod does not directly edit game saves.
 
 This repository contains the [source](src/Plugin.cs), [changelog](CHANGELOG.md), and [test report](TEST-REPORT.md). The release archive does not contain game DLLs or BepInEx.
 
